@@ -58,22 +58,8 @@ const CONFIG = {
           "url": "https://github.com/MorpheApp/MicroG-RE/releases/latest"
         },
         {
-          "label": "ReVanced",
-          "url": "https://github.com/ReVanced/GmsCore/releases/latest"
-        }
-      ]
-    },
-    {
-      "triggers": [
-        "twitter"
-      ],
-      "color": "warning",
-      "title": "Login Issue",
-      "text": "Since October 2025, Twitter has started checking whether the app is modified or if phone integrity fails during login.",
-      "links": [
-        {
-          "label": "Workarounds",
-          "url": "https://t.me/pikopatches/1/59772"
+          "label": "Reseam",
+          "url": "https://github.com/Reseam/gmscore/releases/latest"
         }
       ]
     }
